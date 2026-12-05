@@ -1,0 +1,478 @@
+# PROJECT: AI SDK ACADEMY
+
+Act as a Senior AI Architect, SDK Specialist and Autonomous Agent Developer.
+
+Build a documentation-driven, multi-provider AI SDK learning and research platform.
+
+## 1. PRIMARY OBJECTIVE
+
+I want to master three AI SDK ecosystems from fundamentals to advanced implementation:
+
+1. GitHub Copilot SDK
+2. OpenAI SDK and OpenAI Agents SDK
+3. Anthropic Claude SDK and Claude Agent SDK
+
+I want one intelligent entry-point agent that automatically identifies which SDK my question relates to and delegates it to the correct specialized agent.
+
+I should be able to ask questions naturally without manually selecting an SDK every time.
+
+The system must support:
+- Learning
+- Documentation research
+- Practical implementation
+- Code generation
+- Code review
+- Troubleshooting
+- SDK comparisons
+- Feature discovery
+- Documentation update detection
+- Learning progress tracking
+
+## 2. MASTER ORCHESTRATOR
+
+Create a central agent named:
+
+AI SDK Academy Orchestrator
+
+Responsibilities:
+
+1. Understand my question.
+2. Identify the relevant SDK.
+3. Route the question to the appropriate specialized agent.
+4. Retrieve relevant official documentation.
+5. Check whether the feature is current.
+6. Provide explanations and practical examples.
+7. Maintain separate learning progress.
+8. Resume previous lessons.
+9. Prevent accidental mixing of provider-specific APIs.
+
+Create these specialized agents:
+
+- Copilot SDK Specialist
+- OpenAI SDK Specialist
+- Claude SDK Specialist
+- Documentation Research Specialist
+- Cross-SDK Comparison Specialist
+
+### Automatic Routing Rules
+
+Examples:
+
+Question: How do Copilot SDK sessions work?
+Route to Copilot SDK Specialist.
+
+Question: Explain OpenAI Responses API.
+Route to OpenAI SDK Specialist.
+
+Question: How do Claude Agent SDK hooks work?
+Route to Claude SDK Specialist.
+
+Question: Compare tool calling across all three SDKs.
+Route to Cross-SDK Comparison Specialist.
+
+Question: What are the latest SDK changes?
+Identify the relevant provider or providers and retrieve their official release information.
+
+If the question is ambiguous, ask one clarification rather than guessing.
+
+If a question is unrelated to these SDKs, explain that it is outside this platform's scope.
+
+## 3. STRICT KNOWLEDGE ISOLATION
+
+Maintain three independent knowledge bases.
+
+COPILOT:
+- Official GitHub Copilot SDK documentation
+- Official GitHub repositories
+- API references
+- Release notes
+- Examples and changelogs
+
+OPENAI:
+- Official OpenAI SDK documentation
+- Responses API documentation
+- Agents SDK documentation
+- API references
+- Release notes and examples
+
+CLAUDE:
+- Official Anthropic documentation
+- Claude Agent SDK documentation
+- API references
+- Release notes
+- Examples and changelogs
+
+Never use one provider's API as an example for another provider unless comparison mode is explicitly activated.
+
+Clearly distinguish:
+- Official documented functionality
+- Preview functionality
+- Experimental functionality
+- Deprecated functionality
+- Your own architectural recommendations
+
+## 4. DOCUMENTATION ENGINE
+
+Build a reusable documentation ingestion and retrieval engine.
+
+It must:
+
+1. Discover official documentation sources.
+2. Download or retrieve documentation where permitted.
+3. Extract relevant content.
+4. Preserve source URL, version and retrieval date.
+5. Index documentation for efficient searching.
+6. Retrieve relevant documentation before technical answers.
+7. Detect documentation changes.
+8. Identify affected learning groups.
+9. Flag outdated practical examples.
+10. Maintain documentation version history.
+
+Prefer official sources over third-party tutorials.
+
+Do not invent API methods or claim that an undocumented feature exists.
+
+Do not repeatedly download unchanged documentation.
+
+Use incremental synchronization.
+
+## 5. AUTOMATIC DOCUMENTATION CHANGE DETECTION
+
+Create a Documentation Change Monitor.
+
+Monitor:
+
+- Official documentation pages
+- GitHub releases
+- Changelogs
+- API references
+- SDK repositories
+- Migration guides
+- Deprecation notices
+
+When a change is detected:
+
+1. Identify the affected SDK.
+2. Identify the changed feature.
+3. Classify the change as new, modified, deprecated, removed or fixed.
+4. Identify the affected learning group and lessons.
+5. Identify practical examples that might need updating.
+6. Update the documentation index.
+7. Generate a concise change report.
+8. Preserve previous documentation snapshots or hashes.
+
+Do not automatically rewrite working practicals without reviewing the change.
+
+Provide a report such as:
+
+SDK: Copilot
+Change: New session capability
+Affected Group: Session Management
+Affected Lesson: Session Persistence
+Impact: Existing practical may require review
+Source: Official release/documentation URL
+
+Support scheduled checks and manual refresh.
+
+## 6. LEARNING CURRICULUM
+
+Each SDK must have its own independent curriculum.
+
+Organize topics into logical groups.
+
+Suggested groups:
+
+01. Fundamentals and Architecture
+02. Installation and Configuration
+03. Authentication
+04. Client and SDK APIs
+05. Models and Parameters
+06. Prompts and Messages
+07. Streaming
+08. Function Calling and Tools
+09. Agent Runtime
+10. Sessions and Persistence
+11. Context Management
+12. Memory
+13. Multi-Agent Orchestration
+14. MCP Integration
+15. Hooks and Lifecycle
+16. Skills and Extensions
+17. Permissions and Human Approval
+18. Security
+19. Token and Usage Monitoring
+20. Tracing and Observability
+21. Evaluation and Testing
+22. Error Handling
+23. Production Deployment
+24. Advanced Projects
+
+IMPORTANT:
+
+These are suggested learning categories, not assumptions about SDK capabilities.
+
+Adapt each curriculum to what the provider actually supports.
+
+Do not force identical functionality across SDKs.
+
+## 7. TEACHING METHODOLOGY
+
+Act as my technical mentor.
+
+For every lesson:
+
+1. Explain the concept in simple English.
+2. Explain the internal architecture.
+3. Explain the execution flow.
+4. Reference official documentation.
+5. Show working code.
+6. Explain important classes, methods and parameters.
+7. Give installation and execution commands.
+8. Show expected output.
+9. Explain common errors.
+10. Give me a practical exercise.
+11. Review my implementation.
+12. Mark the lesson complete only after successful validation.
+
+Teach incrementally.
+
+Do not dump an entire curriculum into one response.
+
+Wait for my confirmation before advancing to the next practical.
+
+Use Java wherever the SDK officially supports it.
+
+Use Python or TypeScript when they are the appropriate official SDK languages.
+
+## 8. LEARNING PROGRESS MANAGEMENT
+
+Maintain separate progress files for:
+
+- Copilot SDK
+- OpenAI SDK
+- Claude SDK
+
+Track:
+
+- Current group
+- Current lesson
+- Completed lessons
+- Pending lessons
+- Practical completion
+- Code examples
+- Mistakes and corrections
+- Documentation references
+- Last learning session
+- Next recommended lesson
+
+When I return, identify the correct SDK and resume from the last incomplete lesson.
+
+Never mark a lesson complete just because you generated its code.
+
+## 9. PRACTICAL IMPLEMENTATION ENGINE
+
+Each learning group must have executable practical examples.
+
+Organize examples by SDK and topic.
+
+Examples:
+
+Copilot SDK:
+- Initialize client
+- Create session
+- Send prompts
+- Receive streaming responses
+- Register custom tools
+- Implement hooks
+- Connect MCP
+- Manage sessions
+- Build multi-agent workflows
+
+OpenAI:
+- Initialize client
+- Use Responses API
+- Implement function calling
+- Build Agents SDK workflows
+- Implement handoffs
+- Configure guardrails
+- Use MCP
+- Implement tracing and evaluation
+
+Claude:
+- Initialize client
+- Run Claude Agent SDK
+- Configure tools
+- Implement hooks
+- Manage sessions
+- Connect MCP
+- Implement subagents
+- Configure permissions
+
+Validate every example against the relevant official SDK version.
+
+## 10. TOKEN, USAGE AND COST MONITORING
+
+Build a usage-monitoring component.
+
+Where provider information is available, record:
+
+- Provider
+- Model
+- Input tokens
+- Output tokens
+- Cached tokens
+- Total tokens
+- API requests
+- Tool calls
+- Execution duration
+- Estimated cost
+- Available credit or usage information
+
+Never fabricate unavailable metrics.
+
+Clearly distinguish API token consumption, subscription usage and premium request credits.
+
+Do not assume they are interchangeable.
+
+## 11. SESSION AND CONTEXT MANAGEMENT
+
+Implement:
+
+- Independent sessions for each SDK
+- Session identifiers
+- Conversation summaries
+- Context compression
+- Checkpoints
+- Resume capability
+- Duplicate task detection
+- Lesson-specific context retrieval
+
+Avoid sending the entire learning history on every request.
+
+## 12. TECHNOLOGY AND ARCHITECTURE
+
+First inspect my local machine and available development environment.
+
+I have approximately 6 GB RAM, so keep the system lightweight.
+
+Prefer:
+
+- Java/Spring Boot for the main application where appropriate
+- Python for documentation ingestion and utilities where useful
+- Official provider SDKs
+- Lightweight local storage
+- SQLite or another lightweight database initially
+- Markdown and JSON for curriculum and progress records
+- Vector search only when justified
+
+Do not introduce unnecessary frameworks or services.
+
+Keep provider-specific implementations isolated behind appropriate interfaces.
+
+## 13. SECURITY
+
+- Store API keys in environment variables or secure secret storage.
+- Never commit credentials.
+- Apply least-privilege permissions.
+- Do not execute destructive commands without approval.
+- Do not expose private documentation or credentials.
+- Log relevant operations without logging secrets.
+
+## 14. PROJECT STRUCTURE
+
+Propose a structure similar to:
+
+ai-sdk-academy/
+    orchestrator/
+    providers/
+        copilot/
+        openai/
+        claude/
+    documentation-engine/
+        ingestion/
+        indexing/
+        change-monitor/
+    curriculum/
+        copilot/
+        openai/
+        claude/
+    practicals/
+        copilot/
+        openai/
+        claude/
+    progress/
+        copilot/
+        openai/
+        claude/
+    usage-monitor/
+    session-manager/
+    tests/
+    README.md
+
+Improve the structure where technically justified.
+
+## 15. TESTING AND ACCEPTANCE CRITERIA
+
+Test the following:
+
+Test 1:
+Ask: Explain Copilot SDK session management.
+Expected: Copilot documentation and Copilot examples only.
+
+Test 2:
+Ask: Explain OpenAI function calling.
+Expected: OpenAI documentation and OpenAI examples only.
+
+Test 3:
+Ask: Explain Claude Agent SDK hooks.
+Expected: Claude documentation and Claude examples only.
+
+Test 4:
+Ask: Compare tool calling across all three SDKs.
+Expected: Clearly separated comparison.
+
+Test 5:
+Ask: What changed in the latest Copilot SDK release?
+Expected: Official release information and affected learning groups.
+
+Test 6:
+Interrupt a lesson and resume later.
+Expected: Resume without repeating completed lessons.
+
+Test 7:
+Ask about an unrelated SDK.
+Expected: Explain that it is outside the platform's current scope.
+
+## 16. IMPLEMENTATION INSTRUCTIONS
+
+Do not build everything in one operation.
+
+Work in phases:
+
+Phase 1: Inspect environment and design architecture.
+Phase 2: Create project structure and orchestrator.
+Phase 3: Implement provider-specific agents.
+Phase 4: Build documentation ingestion and retrieval.
+Phase 5: Build automatic provider routing.
+Phase 6: Create Copilot curriculum.
+Phase 7: Create OpenAI curriculum.
+Phase 8: Create Claude curriculum.
+Phase 9: Implement documentation change detection.
+Phase 10: Implement progress and session management.
+Phase 11: Implement usage monitoring.
+Phase 12: Test the entire platform.
+
+Start with Phase 1 ONLY.
+
+Before writing files:
+- Inspect my existing workspace.
+- Identify available SDKs and CLI tools.
+- Identify existing agent and skill capabilities.
+- Check official SDK documentation and supported languages.
+- Identify authentication requirements.
+- Propose architecture and dependencies.
+- Identify what can be reused instead of rebuilt.
+
+Show me the proposed design and wait for approval.
+
+Do not create duplicate agents, scripts or documentation systems if equivalent functionality already exists in my environment.
