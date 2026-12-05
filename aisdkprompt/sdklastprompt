@@ -1,0 +1,40 @@
+I have stored all requirements for my Universal AI SDK Academy in this directory:
+
+`~/prompts/aisdkprompt/`
+
+First, inspect and read ALL five prompt files completely:
+
+1. aisdkAgentPrompt
+2. sdkacademypackageintelligence
+3. sdkcategorizedlearning
+4. sdkupdateintelligence
+5. sdkfinalinstruction
+
+IMPORTANT INSTRUCTIONS:
+
+1. Treat these files as the complete requirements specification.
+2. Do not ask me to copy-paste their contents.
+3. Do not skip any sections.
+4. Identify duplicate, conflicting and missing requirements.
+5. Consolidate everything into ONE integrated architecture.
+6. Ensure SDK Intelligence, Learning Intelligence and Update Intelligence share a common SDK registry, database and progress system.
+7. Include Python package exploration, classes, methods, dependencies, source inspection, RAG, vector databases, embeddings, MCP, agent frameworks and provider-specific SDKs.
+8. Include latest-feature detection and mapping new features to learning groups.
+9. Ensure compatibility with Copilot CLI, Claude CLI and Codex CLI through appropriate project instructions and MCP integration.
+10. Preserve all original prompt files. Do not modify or delete them.
+
+FIRST DELIVERABLE:
+
+Produce:
+- Requirements summary.
+- Missing requirements.
+- Consolidated architecture.
+- Folder structure.
+- Database design.
+- Technology stack.
+- Implementation phases.
+- Testing strategy.
+
+Do not start coding yet.
+
+Wait for my approval before implementing Phase 1.

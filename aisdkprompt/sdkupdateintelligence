@@ -1,0 +1,146 @@
+# SDK UPDATE INTELLIGENCE ENGINE
+
+Build an automated SDK documentation and release monitoring subsystem.
+
+### 1. Monitor platforms
+
+Monitor all registered SDKs and frameworks:
+
+- OpenAI SDK and Agents SDK
+- GitHub Copilot SDK
+- Anthropic Claude SDK and Agent SDK
+- MCP SDK and specification
+- LangChain and LangGraph
+- Google Gemini SDK
+- AWS Bedrock
+- Hugging Face
+- LlamaIndex
+
+Allow additional platforms to be registered dynamically.
+
+### 2. Monitor official sources
+
+Use:
+- Official documentation
+- GitHub repositories and releases
+- Changelogs
+- API references
+- Release notes
+- Migration guides
+- Deprecation announcements
+
+Prioritize official sources.
+
+### 3. Detect changes
+
+Identify:
+- New features
+- New classes and methods
+- New modules
+- API modifications
+- Deprecated APIs
+- Removed APIs
+- Breaking changes
+- Bug fixes
+- Security updates
+- New models
+- New integrations
+
+### 4. Analyze changes
+
+For every change provide:
+- Platform and SDK
+- Version
+- Release date
+- Description
+- Technical impact
+- Previous versus new behavior
+- Migration requirements
+- Compatibility concerns
+- Official source reference
+- Practical implementation example
+
+Distinguish stable, preview, experimental and deprecated functionality.
+
+### 5. Connect updates to learning
+
+Automatically map detected changes to existing learning groups.
+
+Example:
+
+SDK: OpenAI
+Change: New API feature
+Learning group: Core API Exploration
+Action: Create a new lesson and practical.
+
+If an existing lesson is affected, mark it for review rather than creating duplicates.
+
+Never automatically mark new features as mastered.
+
+### 6. Version intelligence
+
+Track:
+- Installed version
+- Latest stable version
+- Preview version
+- Deprecated versions
+- Python compatibility
+- Dependency compatibility
+- Breaking changes
+
+Never automatically upgrade installed packages.
+
+### 7. Dashboard and commands
+
+Provide:
+
+updates
+updates openai
+updates claude
+updates copilot
+updates mcp
+
+check breaking changes
+check deprecated APIs
+show latest features
+show update history
+show pending learning updates
+
+### 8. Historical tracking
+
+Store:
+- SDK
+- Version
+- Change identifier
+- Change classification
+- Detection date
+- Release date
+- Source
+- Learning group
+- Review status
+- Practical implementation status
+
+Avoid duplicate notifications.
+
+### 9. Scheduled and manual scans
+
+Support:
+- Manual scans
+- Individual SDK scans
+- Full platform scans
+- Scheduled scans
+- Incremental scans
+- Previous-version comparisons
+
+Do not assume every SDK has an official changelog API. Use appropriate official release pages, feeds, repositories or documentation sources.
+
+### 10. Accuracy and safety
+
+- Never fabricate release information.
+- Verify changes using official sources.
+- Record source references.
+- Do not automatically modify existing projects.
+- Require approval before package upgrades.
+- Preserve previous documentation and practicals.
+
+Integrate this engine with Package Intelligence, Learning Intelligence, Version Registry and the shared database.

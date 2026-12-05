@@ -1,0 +1,235 @@
+# ADDITIONAL REQUIREMENT: PYTHON SDK INTELLIGENCE ENGINE
+
+Build an advanced Python Package Intelligence and API Exploration subsystem.
+
+My background is Java development. I am familiar with IntelliJ IDEA, class exploration, method navigation, inheritance, call hierarchy, dependency analysis, Maven dependency trees and debugging.
+
+I want equivalent or better capabilities for Python packages and AI SDKs.
+
+## 1. PACKAGE EXPLORER
+
+For every registered SDK:
+
+- Discover installed packages.
+- List all subpackages and modules.
+- Identify classes and functions.
+- Identify public and internal APIs.
+- Display import paths.
+- Show source file locations.
+- Identify package versions.
+- Show dependencies.
+- Support package-level and symbol-level searching.
+
+## 2. CLASS AND METHOD EXPLORER
+
+For selected classes:
+
+- Display class documentation.
+- Show constructors.
+- List methods.
+- List properties.
+- Show method signatures.
+- Show parameter types.
+- Show default values.
+- Show return annotations.
+- Display docstrings.
+- Show inheritance.
+- Show method resolution order (MRO).
+- Identify decorators.
+- Show source code where available.
+
+Allow navigation from a method to related classes and modules.
+
+## 3. CALL HIERARCHY EXPLORER
+
+Provide:
+
+- Function callers.
+- Function callees.
+- Method invocation relationships.
+- Import relationships.
+- Static call graph.
+- Runtime call tracing where practical.
+
+Clearly distinguish statically inferred relationships from relationships observed during execution.
+
+## 4. DEPENDENCY INTELLIGENCE
+
+Implement:
+
+- Direct dependency discovery.
+- Transitive dependency discovery.
+- Dependency tree.
+- Version conflicts.
+- Installed versus required versions.
+- Outdated dependencies.
+- Vulnerability information where trusted data is available.
+- Dependency compatibility.
+- Dependency changes between SDK versions.
+
+## 5. SOURCE CODE EXPLORER
+
+Allow me to navigate the actual SDK source.
+
+For any class or method:
+
+- Find the source file.
+- Open the implementation.
+- Explain important lines.
+- Identify related implementations.
+- Explain internal execution.
+- Trace the request lifecycle.
+
+Do not replace actual source inspection with fabricated explanations.
+
+## 6. TYPE AND EXCEPTION EXPLORER
+
+Explore:
+
+- Type annotations.
+- Generic types.
+- Protocols.
+- Abstract base classes.
+- Pydantic models.
+- Dataclasses.
+- Typed dictionaries.
+- Enums.
+- Exception hierarchies.
+- Custom error classes.
+
+Explain how these types are used by the SDK.
+
+## 7. API VERSION DIFFERENCE ENGINE
+
+Compare two SDK versions.
+
+Identify:
+
+- Added classes.
+- Removed classes.
+- Added methods.
+- Removed methods.
+- Changed signatures.
+- Changed parameters.
+- Changed return types.
+- Changed dependencies.
+- Deprecated functionality.
+- Migration requirements.
+
+Generate a readable API compatibility report.
+
+## 8. EXECUTION FLOW EXPLORER
+
+For a selected SDK method, explain the execution path.
+
+Example:
+
+User Code
+  -> SDK Method
+  -> Request Construction
+  -> Authentication
+  -> HTTP Client
+  -> API Endpoint
+  -> Response Parsing
+  -> Returned Python Object
+
+Use source-code evidence and actual tracing wherever possible.
+
+## 9. RUNTIME AND DEBUGGING LABORATORY
+
+Provide practical experiments for:
+
+- Debugging.
+- Logging.
+- Exception handling.
+- Async execution.
+- Streaming.
+- Retries.
+- Timeouts.
+- Memory consumption.
+- Performance profiling.
+- Test coverage.
+
+Allow practical examples to be executed in isolated environments.
+
+## 10. DOCUMENTATION GENERATION
+
+Investigate and integrate:
+
+- Python inspect
+- pydoc
+- Sphinx
+- pdoc
+- AST analysis
+- Importlib metadata
+- Static type analysis tools
+
+Do not unnecessarily reimplement existing capabilities.
+
+## 11. AI SDK MASTERY TRACK
+
+Every SDK must have an advanced learning curriculum.
+
+Organise learning into:
+
+01. Fundamentals
+02. Architecture
+03. Installation and Configuration
+04. Package Exploration
+05. Classes and Methods
+06. Internal Implementation
+07. Core API Usage
+08. Models and Parameters
+09. Prompts and Messages
+10. Streaming
+11. Tool Calling
+12. Structured Outputs
+13. Agent Development
+14. Sessions and Context
+15. Memory
+16. MCP
+17. Multi-Agent Systems
+18. Async Programming
+19. Authentication and Security
+20. Error Handling
+21. Testing and Evaluation
+22. Tracing and Observability
+23. Performance
+24. Deployment
+25. Advanced Projects
+
+Adapt the curriculum to the actual capabilities of each SDK.
+
+## 12. LEARNING VALIDATION
+
+For every topic:
+
+- Explain the concept.
+- Show the API.
+- Explain the source implementation.
+- Provide a working practical.
+- Ask questions.
+- Give exercises.
+- Review my code.
+- Identify mistakes.
+- Track completion.
+
+Do not mark a lesson complete until its practical has been validated.
+
+## 13. ENGINEERING REQUIREMENTS
+
+Use static analysis before runtime introspection where possible.
+
+Never blindly import and execute arbitrary third-party packages.
+
+Use isolated environments for runtime experiments.
+
+Handle dynamically generated APIs separately.
+
+Clearly identify public APIs, private APIs and undocumented implementation details.
+
+Record the package version used for every inspection.
+
+Do not assume that the latest documentation matches the locally installed version.
+
+The objective is to provide an IDE-like exploration and learning experience for every AI SDK.

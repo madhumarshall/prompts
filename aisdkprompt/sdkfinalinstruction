@@ -1,0 +1,25 @@
+Before implementing anything, inspect all the requirements I have provided.
+
+Consolidate them into one architecture.
+
+Identify:
+- Duplicate requirements.
+- Missing components.
+- Dependencies between modules.
+- Shared database entities.
+- Common services.
+- Required Python packages.
+- External API requirements.
+- Security considerations.
+
+Create a phased implementation plan.
+
+Do not generate the entire codebase in one response.
+
+Implement one module at a time, test it, verify its integration and then proceed to the next module.
+
+Preserve existing working code. Do not overwrite files without inspecting them first.
+
+The final application must work in two modes:
+1. Through an interactive CLI.
+2. Through existing AI coding CLIs such as Copilot, Claude and Codex, which should be able to inspect and reuse the same codebase.

@@ -1,0 +1,533 @@
+# ADDITIONAL REQUIREMENT: SDK-WISE CATEGORIZED LEARNING ENGINE
+
+Build a comprehensive learning management system for every registered AI SDK and framework.
+
+The objective is to master each SDK independently, from fundamentals to advanced production implementation.
+
+## 1. INDEPENDENT SDK LEARNING PATHS
+
+Create separate learning curricula for:
+
+- OpenAI Python SDK
+- OpenAI Agents SDK
+- Microsoft/GitHub Copilot SDK
+- Anthropic Claude SDK
+- Claude Agent SDK
+- MCP Python SDK
+- LangChain
+- LangGraph
+- LlamaIndex
+- Google Gemini SDK
+- AWS Bedrock SDK
+- Hugging Face
+- Other emerging AI SDKs and frameworks.
+
+Each SDK must have its own learning groups, lessons, practicals and progress tracking.
+
+## 2. STANDARD LEARNING CATEGORIES
+
+Organize each SDK into appropriate learning groups.
+
+GROUP 01: Introduction and Fundamentals
+- What is the SDK?
+- Why was it introduced?
+- Architecture
+- Use cases
+- Installation
+- Configuration
+
+GROUP 02: Package and Module Architecture
+- Package structure
+- Modules
+- Submodules
+- Classes
+- Functions
+- Dependencies
+- Internal architecture
+
+GROUP 03: Core API Exploration
+- Main APIs
+- Classes and methods
+- Parameters
+- Return types
+- Configuration options
+- API examples
+
+GROUP 04: Authentication and Configuration
+- API keys
+- Environment variables
+- Authentication mechanisms
+- Configuration management
+- Security
+
+GROUP 05: Models and Inference
+- Model selection
+- Model parameters
+- Model capabilities
+- Request and response lifecycle
+- Model switching
+
+GROUP 06: Prompt Engineering
+- System instructions
+- User messages
+- Message roles
+- Structured prompts
+- Prompt templates
+- Prompt management
+
+GROUP 07: Streaming and Async Programming
+- Streaming
+- Async and await
+- Concurrent execution
+- Event handling
+- Cancellation
+- Timeouts
+
+GROUP 08: Function and Tool Calling
+- Function definitions
+- Tool schemas
+- Parameter validation
+- Tool execution
+- Error handling
+- Multiple tools
+
+GROUP 09: Agent Development
+- Agent initialization
+- Agent configuration
+- Agent execution
+- Tool integration
+- Agent lifecycle
+- Multi-agent orchestration
+
+GROUP 10: Context and Session Management
+- Context windows
+- Conversation history
+- Session lifecycle
+- State management
+- Context compression
+- Checkpointing
+
+GROUP 11: Memory and Knowledge
+- Short-term memory
+- Long-term memory
+- Embeddings
+- Vector databases
+- Retrieval
+- RAG
+
+GROUP 12: MCP Integration
+- MCP fundamentals
+- MCP clients
+- MCP servers
+- Tools
+- Resources
+- Prompts
+- Transports
+- Authentication
+- Multiple MCP integrations
+
+GROUP 13: Advanced Agent Architecture
+- Multi-agent systems
+- Delegation
+- Handoffs
+- Workflows
+- Human-in-the-loop
+- Guardrails
+- Permissions
+
+GROUP 14: Observability and Evaluation
+- Logging
+- Tracing
+- Metrics
+- Token monitoring
+- Cost monitoring
+- Evaluation
+- Testing
+
+GROUP 15: Error Handling and Reliability
+- SDK exceptions
+- Retry mechanisms
+- Rate limits
+- Network errors
+- Recovery
+- Fault tolerance
+
+GROUP 16: Production Engineering
+- Deployment
+- Scalability
+- Security
+- Performance
+- Monitoring
+- Enterprise integration
+
+GROUP 17: Advanced Projects
+- Build complete applications.
+- Integrate multiple SDKs.
+- Implement custom agents.
+- Build MCP-based systems.
+- Develop RAG applications.
+- Build production-ready AI applications.
+
+These are common learning categories, not mandatory features of every SDK. Adapt the actual lessons to each SDK's documented capabilities.
+
+## 3. LESSON STRUCTURE
+
+Every learning group must contain numbered lessons.
+
+For every lesson provide:
+
+1. Concept explanation.
+2. Technical architecture.
+3. Internal execution flow.
+4. Relevant packages and modules.
+5. Classes and methods.
+6. Parameters and return types.
+7. Practical implementation.
+8. Complete source code.
+9. Execution commands.
+10. Expected output.
+11. Common errors.
+12. Exercises.
+13. Knowledge assessment.
+
+Teach one lesson at a time.
+
+Wait for my confirmation and practical output before advancing.
+
+## 4. JAVA DEVELOPER LEARNING MODE
+
+I have a Java development background.
+
+Where useful, compare Python and AI SDK concepts with:
+
+- Java classes and interfaces.
+- Maven dependencies.
+- Spring dependency injection.
+- Annotations and decorators.
+- REST clients.
+- CompletableFuture and asynchronous programming.
+- Exception hierarchies.
+- JVM execution and Python runtime behavior.
+
+Explain the differences accurately rather than forcing every Python concept into a Java equivalent.
+
+## 5. LEARNING PROGRESS TRACKER
+
+Maintain separate progress for every SDK.
+
+Track:
+
+- SDK name and version.
+- Current learning group.
+- Current lesson.
+- Completed lessons.
+- Pending lessons.
+- Practical completion.
+- Assessment results.
+- Topics requiring revision.
+- Last learning session.
+- Next recommended lesson.
+
+Allow learning to resume from the exact previous position.
+
+## 6. LATEST FEATURES TO LEARNING MAPPING
+
+When a new feature is detected:
+
+1. Identify its SDK.
+2. Identify the affected learning group.
+3. Determine whether a new lesson is needed.
+4. Identify affected completed lessons.
+5. Check whether existing practicals need updating.
+6. Generate a new practical when appropriate.
+7. Preserve previous versions and learning history.
+
+Example:
+
+Provider: OpenAI
+Feature: Newly introduced API capability
+Learning Group: Core API Exploration
+Lesson: New API capability
+Practical: Implement and test the feature
+Status: New lesson available
+
+Never silently mark a new feature as learned.
+
+## 7. SDK MASTERY DASHBOARD
+
+Display:
+
+- Total registered SDKs.
+- Learning progress per SDK.
+- Completed learning groups.
+- Pending practicals.
+- Assessment scores.
+- Newly introduced features.
+- Topics requiring revision.
+- Recommended next lesson.
+
+Provide commands such as:
+
+learn openai
+learn claude
+learn copilot
+learn mcp
+
+resume openai
+resume claude
+
+compare openai claude
+show learning progress
+show latest features
+
+The system must support both interactive menu navigation and natural-language requests.
+
+## 8. MASTERY VALIDATION
+
+Do not measure mastery only by reading documentation.
+
+Evaluate through:
+
+- Conceptual questions.
+- API identification.
+- Code implementation.
+- Debugging exercises.
+- Architecture explanations.
+- Integration projects.
+- Practical assessments.
+
+Only mark a topic mastered when the required practical and assessment criteria are satisfied.
+
+
+# ADDITIONAL LEARNING TRACK: ADVANCED AI ENGINEERING ECOSYSTEM
+
+Build a comprehensive, practical learning curriculum covering the following groups. Integrate these topics with the existing SDK learning tracks for OpenAI, Anthropic Claude, GitHub Copilot and other AI platforms.
+
+## GROUP 1: LLM FUNDAMENTALS AND ARCHITECTURE
+- LLM architecture and transformer fundamentals
+- Tokens and tokenization
+- Context windows and context management
+- Attention mechanisms
+- Inference and generation
+- Sampling parameters
+- Streaming and structured outputs
+- Function calling and tool calling
+- Model limitations and evaluation
+
+## GROUP 2: EMBEDDINGS AND SEMANTIC SEARCH
+- Embedding fundamentals
+- Text and multimodal embeddings
+- Embedding dimensions
+- Similarity metrics
+- Cosine similarity and Euclidean distance
+- Semantic search
+- Dense and sparse embeddings
+- Embedding model comparisons
+- Practical embedding implementations using different SDKs
+
+## GROUP 3: VECTOR DATABASES
+Explore each database independently, including its Python packages, APIs, classes, methods, configuration and implementation.
+
+- Chroma
+- FAISS
+- Qdrant
+- Pinecone
+- Weaviate
+- Milvus
+- PostgreSQL pgvector
+- Elasticsearch vector search
+
+Cover:
+- Collections and indexes
+- Vector insertion and deletion
+- Similarity queries
+- Metadata filtering
+- Indexing strategies
+- Persistence
+- Distributed deployment
+- Performance and scaling
+- Database comparisons
+
+## GROUP 4: RAG FUNDAMENTALS
+- What is RAG and why it is needed
+- Document ingestion
+- Document loaders
+- Text extraction
+- Chunking and chunk overlap
+- Metadata extraction
+- Embedding generation
+- Vector storage
+- Retrieval
+- Context construction
+- LLM response generation
+- Source citations and grounding
+
+## GROUP 5: ADVANCED RAG
+- Hybrid search
+- Reranking
+- Query expansion
+- Query rewriting
+- Multi-query retrieval
+- Parent-child retrieval
+- Contextual retrieval
+- Multi-hop RAG
+- Adaptive RAG
+- Agentic RAG
+- GraphRAG
+- Multimodal RAG
+- RAG evaluation and optimization
+
+## GROUP 6: AI FRAMEWORKS AND ORCHESTRATION
+Explore fundamentals through advanced implementation.
+
+- LangChain
+- LangGraph
+- LlamaIndex
+- Haystack
+- Semantic Kernel
+- Spring AI
+- Other relevant emerging frameworks
+
+Cover components, architecture, integrations, execution flow, APIs, tools, agents, memory and production usage.
+
+## GROUP 7: MCP ECOSYSTEM
+- MCP architecture and protocol
+- MCP clients and servers
+- Resources
+- Prompts
+- Tools
+- Transports
+- STDIO and HTTP
+- Authentication and authorization
+- MCP SDKs
+- Tool discovery and registration
+- MCP server implementation
+- MCP client implementation
+- Integration with OpenAI, Claude and other supported platforms
+- Production deployment and security
+
+## GROUP 8: AI AGENTS AND MULTI-AGENT SYSTEMS
+- Agent architecture
+- Tool selection
+- Function calling
+- Planning and execution
+- Agent memory
+- State management
+- Short-term and long-term memory
+- Multi-agent orchestration
+- Human approval workflows
+- Agent communication
+- Agent evaluation
+- Error handling and recovery
+
+## GROUP 9: MODEL PROVIDERS AND MODEL ROUTING
+Explore:
+- OpenAI
+- Anthropic
+- Google Gemini
+- AWS Bedrock
+- Hugging Face
+- Groq
+- Ollama
+- Other relevant providers
+
+Cover model selection, provider APIs, authentication, streaming, rate limits, fallbacks, model routing, pricing and usage tracking.
+
+## GROUP 10: PYTHON AI PACKAGE INTELLIGENCE
+For every selected package:
+- Discover modules and subpackages.
+- Identify classes, functions and methods.
+- Display signatures and parameter types.
+- Display return types and annotations.
+- Explore inheritance and decorators.
+- Display docstrings and source locations.
+- Explore dependencies.
+- Identify public and internal APIs.
+- Show practical usage examples.
+- Explain relationships between packages.
+- Identify deprecated and experimental APIs.
+
+Use Python introspection, inspect, help(), pydoc, importlib.metadata and relevant static-analysis tools.
+
+## GROUP 11: AI EVALUATION AND OBSERVABILITY
+- Prompt evaluation
+- Model evaluation
+- RAG evaluation
+- Retrieval quality
+- Faithfulness and relevance
+- Hallucination detection
+- Tracing and observability
+- Token and cost tracking
+- Latency monitoring
+- Experiment tracking
+- Regression testing
+
+Explore relevant tools such as LangSmith, Langfuse, Arize Phoenix and OpenTelemetry integrations.
+
+## GROUP 12: PRODUCTION AI ENGINEERING
+- API development using FastAPI
+- Authentication and authorization
+- Async programming
+- Streaming APIs
+- Caching
+- Rate limiting
+- Background processing
+- Docker deployment
+- Kubernetes deployment
+- CI/CD
+- Secrets management
+- Monitoring
+- Scaling and reliability
+- Security and governance
+
+## GROUP 13: MULTIMODAL AI
+- Image understanding
+- Audio processing
+- Speech-to-text
+- Text-to-speech
+- Video understanding
+- Document intelligence
+- Vision-language models
+- Multimodal embeddings
+- Multimodal RAG
+
+## GROUP 14: HANDS-ON INTEGRATION PROJECTS
+
+Build progressively:
+
+1. Basic LLM application using OpenAI SDK.
+2. Equivalent application using Claude SDK.
+3. Equivalent application using other supported SDKs.
+4. MCP client and server.
+5. Document ingestion and embedding pipeline.
+6. Vector database integration.
+7. Complete RAG application.
+8. Agent with multiple tools.
+9. Multi-agent workflow.
+10. Agentic RAG application.
+11. AI application with FastAPI.
+12. Enterprise Java Spring Boot integration using Spring AI.
+13. Production-ready AI application with observability and evaluation.
+
+## LEARNING RULES
+
+- Organize everything into numbered learning groups and lessons.
+- Teach one group at a time, in sequence.
+- Start with fundamentals and progress to advanced implementation.
+- Explain concepts first in plain English, then technically.
+- Use Java and Spring Boot comparisons wherever useful.
+- Show actual Python imports, classes, methods, parameters and return types.
+- Provide runnable practical examples.
+- Explain every important line of code.
+- Include expected console output.
+- Ask me to execute practicals and review my output before moving forward.
+- Track completed, pending and skipped lessons.
+- Never repeat completed lessons unnecessarily.
+- Distinguish stable, preview, experimental and deprecated features.
+- Use official documentation and changelogs for current information.
+- Maintain a record of documentation URLs and last verification dates.
+- Do not assume every provider supports identical capabilities.
+- Clearly distinguish provider-specific features from framework-level features.
+- Include comparisons and equivalent implementations across SDKs wherever possible.
+
+The objective is to develop advanced, practical AI engineering expertise, not merely learn how to call model APIs.
